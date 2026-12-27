@@ -18,6 +18,7 @@ The potentiometer controls the light's power by reducing or increasing its volta
 # Notes while building
 - Solder the wires to the electrical tape
 - Cut the plastic so it fits inside the prints (usually 19.4cm x 24.4cm works)
+- Loop the Copper tape around the slot given and glue the magnets in the slot given too
 
 # 3D Prints, Documentations, Wiring Diagrams
 <img width="1273" height="489" alt="image" src="https://github.com/user-attachments/assets/1dba9441-3a1d-4140-91a4-5a70ae05687a" />
